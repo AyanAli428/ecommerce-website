@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <link rel="stylesheet" href="./Shop.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+</head>
+<body>
+ 
+
+
+
+    <!-- HEADER CODE -->
+
+<div class="Container-Fluid">
+      <!------------------------------ Top Info Bar ----------------------->
+<div id="header-wrapper">
+
+  <!-- Top Info Bar -->
+  <div class="top-info-bar">
+    <div class="top-left">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-pinterest"></i></a>
+      <a href="#"><i class="fab fa-snapchat"></i></a>
+      <a href="#"><i class="fab fa-youtube"></i></a>
+    </div>
+
+    <div class="top-center">
+      Free shipping for standard order over $100
+    </div>
+
+    <div class="top-right">
+      <span>fashe@example.com</span>
+      <select>
+        <option>USD</option>
+        <option>EUR</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+     <header class="header">
+            <!-- left logo -->
+            <div class="header-image">
+                <a href="index.html"><img src="./Assets/Shop-Assets/Header-image/Header-images.png" alt="Header-image"></a>
+            </div>
+            <!-- Navigation Bar -->
+            <div class="header-nav">
+                <nav>
+                    <ul class="menu">
+                        <li class="dropdown">
+                            <a href="./index.html">HOME</a>
+                            <ul class="dropdown-menu" id="dropdown-menu">
+                                <li><a href="#">Dresses</a></li>
+                                <li><a href="#">Watches</a></li>
+                                <li><a href="#">Bags</a></li>
+                                <li><a href="#">Sunglasses</a></li>
+                            </ul>
+
+                        </li>
+                        <li><a href="./shop.html">SHOP</a></li>
+                        <li id="Sale"><a href="#">SALE</a></li>
+                        <li><a href="#">BLOG</a></li>
+                        <li><a href="./about.html">ABOUT</a></li>
+                        <li><a href="./contact.html">CONTACT</a></li>
+                    </ul>
+                </nav>
+
+
+            </div>
+
+
+            <!-- right icons -->
+            <div class="header-icons">
+                <div class="search-icon"><a href="#"><i class="fa-solid fa-magnifying-glass"></i></a></div>
+                <div class="cart-icon"><a href="#"><i class="fa-solid fa-cart-shopping"></i></a></div>
+                <div class="wishlist-icon"><a href="#"><i class="fa-regular fa-heart"></i></a></div>
+            </div>
+
+
+
+
+
+
+
+
+
+
+            <!-- off Canvas code -->
+            <div class="hamburger-image">
+                <button class="btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight"
+                    aria-controls="offcanvasRight"><img src="./Assets/Shop-Assets/Hamburger-images/hamburger.png" alt="hamburger-image"></button>
+
+                <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight"
+                    aria-labelledby="offcanvasRightLabel">
+                    <div class="offcanvas-header">
+                        <h5 class="offcanvas-title" id="offcanvasRightLabel">  <div class="social-icons">
+    <a href="https://www.facebook.com" target="_blank">
+      <i class="fab fa-facebook"></i> <!-- Facebook icon -->
+    </a>
+    <a href="https://www.instagram.com" target="_blank">
+      <i class="fab fa-instagram"></i> <!-- Instagram icon -->
+    </a>
+    <a href="https://www.pinterest.com" target="_blank">
+      <i class="fab fa-pinterest"></i> <!-- Pinterest icon -->
+    </a>
+    <a href="https://www.snapchat.com" target="_blank">
+      <i class="fab fa-snapchat"></i> <!-- Snapchat icon -->
+    </a>
+    <a href="https://www.youtube.com" target="_blank">
+      <i class="fab fa-youtube"></i> <!-- YouTube icon -->
+    </a>
+  </div></h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body">
+                             <nav>
+                    <ul class="menu">
+                        <li class="dropdown">
+                            <a href="./index.html">HOME</a>
+                            <ul class="dropdown-menu" id="dropdown-menu">
+                                <li><a href="#">Dresses</a></li>
+                                <li><a href="#">Watches</a></li>
+                                <li><a href="#">Bags</a></li>
+                                <li><a href="#">Sunglasses</a></li>
+                            </ul>
+
+                        </li>
+                        <li><a href="./shop.html">SHOP</a></li>
+                        <li><a href="#">SALE</a></li>
+                        <li><a href="#">BLOG</a></li>
+                        <li><a href="./about.html">ABOUT</a></li>
+                        <li><a href="./contact.html">CONTACT</a></li>
+                    </ul>
+                </nav>
+                    </div>
+                </div>
+            </div>
+        </header>  
+
+
+</div>
+
+              <!-- Shop-Page-banner -->
+        <section class="Shop-banner">
+            <div class="banner">
+                <h1>PRODUCTS</h1>
+                <h6>New Arrivals Women Collection 2025</h6>
+            </div>
+
+        </section>
+
+    <!-- Products  -->
+<section class="Product-Section">
+  <div class="shop-container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+
+      <!-- Categories -->
+      <div class="categories">
+        <h4>Categories</h4>
+        <ul class="category-list">
+          <li onclick="filterProducts('all')">All</li>
+          <li onclick="filterProducts('women')">Women</li>
+          <li onclick="filterProducts('men')">Men</li>
+          <li onclick="filterProducts('electronics')">Electronics</li>
+          <li onclick="filterProducts('jewelry')">Jewelry</li>
+        </ul>
+      </div>
+
+      <!-- Filters -->
+      <div class="filters">
+        <h4>Filters</h4>
+
+        <!-- Price Filter -->
+        <div class="filter-box">
+          <h5>Price</h5>
+          <input type="range" min="0" max="200" value="100" class="price-range">
+          <p class="price-text">Range: $0 - $200</p>
+          <button class="filter-btn">FILTER</button>
+        </div>
+
+        <!-- Color Filter -->
+        <div class="filter-box">
+          <h5>Color</h5>
+          <div class="color-options">
+            <span class="color blue"></span>
+            <span class="color green"></span>
+            <span class="color orange"></span>
+            <span class="color red"></span>
+            <span class="color brown"></span>
+            <span class="color black"></span>
+            <span class="color gray"></span>
+          </div>
+        </div>
+
+        <!-- Search -->
+        <div class="filter-box">
+          <input type="text" placeholder="Search Products..." class="search-input">
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Products Section -->
+    <div class="products-container">
+
+      <!-- Top Sorting -->
+      <div class="top-sort">
+        <div>
+          <select>
+            <option>Default Sorting</option>
+            <option>Popularity</option>
+            <option>Newest</option>
+          </select>
+
+          <select>
+            <option>Price</option>
+            <option>Low to High</option>
+            <option>High to Low</option>
+          </select>
+        </div>
+
+        <div class="result-count">
+          Showing 1–12 of 16 results
+        </div>
+      </div>
+
+      <div class="products" id="products"></div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+     <!-- footer -->
+
+         <footer class="footer">
+  <div class="container">
+    <div class="footer-row">
+      <div class="footer-col">
+        <h3>GET IN TOUCH</h3>
+        <p>Any questions? Let us know in store at 8th floor, 379 Hudson St, New York, NY 10018 or call us on (+1) 96 716 6879</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-pinterest"></i></a>
+          <a href="#"><i class="fab fa-snapchat"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3>CATEGORIES</h3>
+        <ul>
+          <li><a href="#">Men</a></li>
+          <li><a href="#">Women</a></li>
+          <li><a href="#">Dresses</a></li>
+          <li><a href="#">Sunglasses</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>LINKS</h3>
+        <ul>
+          <li><a href="#">Search</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Returns</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>HELP</h3>
+        <ul>
+          <li><a href="#">Track Order</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">FAQs</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>NEWSLETTER</h3>
+        <input type="email" placeholder="email@example.com">
+        <button type="submit"><a href="#">SUBSCRIBE</a></button>
+      </div>
+    </div>
+
+        <div class="footer-bottom">
+    
+<div class="payment-methods">
+  <img src="./Assets/Shop-Assets/Footer-Images/paypal1.png" alt="PayPal">
+  <img src="./Assets/Shop-Assets/Footer-Images/visa2.png" alt="Visa">
+  <img src="./Assets/Shop-Assets/Footer-Images/mastercard3.png" alt="Mastercard">
+  <img src="./Assets/Shop-Assets/Footer-Images/express4.png" alt="American Express">
+  <img src="./Assets/Shop-Assets/Footer-Images/discover5.png" alt="Discover">
+</div>
+      <p>&copy; 2017 Colorlib. All rights reserved.</p>
+
+    </div>
+
+    
+  </div>
+  
+</footer>    
+<script>
+let headerWrapper = document.getElementById("header-wrapper");
+let lastScroll = 0;
+
+window.addEventListener("scroll", function () {
+  let currentScroll = window.pageYOffset;
+
+  if (currentScroll > lastScroll && currentScroll > 50) {
+    // Scroll down → hide top bar
+    headerWrapper.style.top = "-50px";
+  } else {
+    // Scroll up → show top bar
+    headerWrapper.style.top = "0";
+  }
+
+  lastScroll = currentScroll;
+});
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>   
+<script src="shop.js"></script> 
+</body>
+</html>
